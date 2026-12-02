@@ -19,8 +19,8 @@ export default function Contact() {
       >
         <h2 className="section-title">Get In Touch</h2>
         <p className="text-sm leading-relaxed text-zinc-400 sm:text-base">
-          I&apos;m currently open to software engineering internships, part-time dev roles, and
-          collaborative projects in Adelaide or remote.
+          I&apos;m currently open to IT internships or part-time roles, and collaborative projects
+          in Adelaide or remote.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-4 pt-2">
           <a

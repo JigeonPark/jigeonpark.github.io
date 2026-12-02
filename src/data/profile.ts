@@ -16,7 +16,6 @@ export interface EducationItem {
 export const profile = {
   name: "Jigeon Park",
   brand: "JP",
-  roleTitle: "Software Engineer & CS Student",
   location: "Adelaide, South Australia",
   email: "jnpk.zf@gmail.com",
   github: "https://github.com/jigeonpark",
@@ -24,18 +23,16 @@ export const profile = {
   linkedin: "https://www.linkedin.com/in/jigeonpark",
   heroHeadline: "I build practical, efficient software for the web & beyond.",
   summary:
-    "Motivated and adaptable Computer Science student at Adelaide University with hands-on experience in front-end and full-stack web development using React, Next.js, TypeScript, and Python. Passionate about building clean, practical applications.",
+    "A passionate junior developer and Computer Science student at Adelaide University focused on creating and maximizing efficiency across front-end, back-end, and embedded software development, with a strong interest in computers and hardware.",
   aboutParagraphs: [
-    "Currently pursuing a Bachelor of Computer Science at Adelaide University after completing a Diploma of Information Technology at SAIBT (Eynesbury College) and graduating from Daegu Software Meister High School in South Korea.",
-    "From building responsive Next.js interfaces and Flask/MySQL web apps to compiling C++ game engines into WebAssembly, I enjoy bridging low-level fundamentals with modern web experiences.",
+    "I have hands-on experience in web front-end development from a company in South Korea (UNIVA) as well as back-end and embedded software development, and I am currently pursuing a Bachelor of Computer Science at Adelaide University.",
+    "Outside of coursework and web engineering, I enjoy exploring computers, hardware, photography, and golf.",
   ],
   skills: {
-    frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML/CSS", "Tailwind CSS"],
-    backendAndSystems: ["Python (Flask)", "C++", "C", "C#", "MySQL", "Firebase", "WebAssembly"],
-    toolsAndCerts: ["Git / GitHub", "Network Manager (Korean National Certificate, 04.2023)"],
+    frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML/CSS"],
+    backendAndSystems: ["Python (Flask)", "C", "C#", "MySQL",],
+    toolsAndCerts: ["Git / GitHub", "Network Manager (Korean National Certificate)"],
   },
-  languages: ["Korean (Native)", "English (Fluent)"],
-  hobbies: ["Golf", "Landscape & Astrophotography", "PC Games"],
   experiences: [
     {
       role: "Kitchen Hand",

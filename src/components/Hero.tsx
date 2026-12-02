@@ -17,13 +17,15 @@ export default function Hero() {
       >
         <motion.div
           variants={fadeInUp}
-          className="flex items-center gap-3 font-mono text-sm text-indigo-400"
+          className="flex items-center font-mono text-sm text-indigo-400 mb-2"
         >
-          <span>Hi, my name is</span>
-          <span className="inline-flex items-center gap-1 text-xs text-zinc-500">
-            <MapPin className="h-3.5 w-3.5" />
-            {profile.location}
-          </span>
+          <div className="flex justify-between w-full m-0">
+            <p>Hi, my name is</p>
+            <p className="inline-flex items-center gap-1 text-xs text-zinc-500">
+              <MapPin className="h-3.5 w-3.5" />
+              {profile.location}
+            </p>
+          </div>
         </motion.div>
 
         <motion.h1 variants={fadeInUp} className="text-4xl font-bold tracking-tight sm:text-6xl">
