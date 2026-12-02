@@ -15,7 +15,7 @@ export interface EducationItem {
 
 export const profile = {
   name: "Jigeon Park",
-  brand: "JP",
+  brand: "JPK",
   location: "Adelaide, South Australia",
   email: "jnpk.zf@gmail.com",
   github: "https://github.com/jigeonpark",
