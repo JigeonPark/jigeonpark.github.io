@@ -21,7 +21,6 @@ export const projects: Project[] = [
       "Modular developer portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion, separating profile/project data and reusable UI sections for easy maintenance.",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
     githubUrl: "https://github.com/JigeonPark/jigeonpark.github.io",
-    demoUrl: "https://jigeonpark.github.io",
   },
   {
     title: "Ji's Golf Score Calculator",

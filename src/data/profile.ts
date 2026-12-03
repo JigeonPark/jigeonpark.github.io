@@ -25,13 +25,13 @@ export const profile = {
   summary:
     "A passionate junior developer and Computer Science student at Adelaide University focused on creating and maximizing efficiency across front-end, back-end, and embedded software development, with a strong interest in computers and hardware.",
   aboutParagraphs: [
-    "I have hands-on experience in web front-end development from a company in South Korea (UNIVA) as well as back-end and embedded software development, and I am currently pursuing a Bachelor of Computer Science at Adelaide University.",
+    "I have hands-on experience in web front-end development from a company in South Korea as well as back-end and embedded software development, and I am currently pursuing a Bachelor of Computer Science at Adelaide University.",
     "Outside of coursework and web engineering, I enjoy exploring computers, hardware, photography, and golf.",
   ],
   skills: {
     frontend: ["React.js", "Next.js", "TypeScript", "JavaScript", "HTML/CSS"],
-    backendAndSystems: ["Python (Flask)", "C", "C#", "MySQL",],
-    toolsAndCerts: ["Git / GitHub", "Network Manager (Korean National Certificate)"],
+    backendAndSystems: ["Python", "C", "C#", "MySQL",],
+    toolsAndCerts: ["Git / GitHub", "Network Manager (Korean Certificate)"],
   },
   experiences: [
     {
