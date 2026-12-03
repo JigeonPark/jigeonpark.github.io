@@ -16,7 +16,7 @@ export const projects: Project[] = [
   //   demoUrl: "https://jigeonpark.github.io",
   // },
   {
-    title: "Personal Developer Portfolio",
+    title: "Personal Portfolio Website",
     description:
       "Modular developer portfolio built with Next.js App Router, TypeScript, Tailwind CSS, and Framer Motion, separating profile/project data and reusable UI sections for easy maintenance.",
     techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion"],
